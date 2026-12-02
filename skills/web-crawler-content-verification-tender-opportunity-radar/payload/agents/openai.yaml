@@ -1,0 +1,19 @@
+display_name: "网络爬虫内容核对招投标商机雷达"
+display_name_en: "Web Crawler Content Verification Tender Opportunity Radar"
+short_description: "发现网络爬虫内容核对招投标线索，核验采集范围与内容校验边界"
+description: "查询网络爬虫内容核对、网页内容采集核对与网站内容巡检核对的采购、中标与采购意向公告，覆盖爬虫采集系统、网页内容抓取与比对、内容核对与差错校验、网站内容巡检、政务公开内容核查、链接与死链检查、敏感词与错别字检测、采集任务调度、数据清洗与入库、系统新建升级、集成实施及运维服务；具体采集站点范围、核对规则与字段、抓取频次、并发与数据量、部署方式、许可数量及服务期限以公告及采购文件原文为准，不预设固定配置。默认全国近30个自然日第1页，按需核验建设性质、采集与核对范围、目标站点授权、接口集成、数据迁移、信创与等保及金额口径，分析默认近6个月有限样本。区分采集系统建设、内容核对服务、巡检值守、软件许可与SaaS订阅、集成实施、运维服务及配套硬件；纯舆情监测处置、AI生成内容安全审核、工业与物联网数据采集系统、通用数据治理与数据复制工具、门户网站建设运维、网络安全漏洞扫描及通用信息化大包不自动纳入。仅限公开可访问内容，不绕过访问控制、不采集个人信息或涉密内容。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $web-crawler-content-verification-tender-opportunity-radar 查找网络爬虫内容核对招投标商机，并依据公告核验采集站点范围、内容核对规则与字段、抓取频次、目标站点授权、接口集成及数据迁移要求。"
+examples_zh:
+  - "查全国近30天网络爬虫内容核对采购公告，先看第1页。"
+  - "核验这份招标是否明确写出采集站点范围、内容核对规则与字段、抓取频次、目标站点授权、接口集成及数据迁移要求。"
+  - "分析近6个月网络爬虫内容核对招投标公告的地区分布，区分采集系统建设、内容核对服务与巡检值守，说明样本范围与限制。"
+examples_en:
+  - "Find web crawler content verification procurement notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the target site scope, content checking rules and fields, crawl frequency, site authorisation, interfaces and data migration requirements."
+  - "Analyze the regional distribution of web crawler content verification tenders over the last six months, separating crawling system builds, content checking services and inspection duty, and state the sample limits."
+interface:
+  display_name: "网络爬虫内容核对招投标商机雷达"
+  short_description: "发现网络爬虫内容核对招投标线索，核验采集范围与内容校验边界"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $web-crawler-content-verification-tender-opportunity-radar 查找并核验网络爬虫内容核对招投标商机。"
